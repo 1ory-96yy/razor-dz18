@@ -1,0 +1,10 @@
+C:\razor\WebApplication13\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.GeneratedMSBuildEditorConfig.editorconfig
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.AssemblyInfoInputs.cache
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.AssemblyInfo.cs
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.csproj.CoreCompileInputs.cache
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.MvcApplicationPartsAssemblyInfo.cache
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.RazorAssemblyInfo.cache
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.RazorAssemblyInfo.cs
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.csproj.AssemblyReference.cache
+C:\razor\WebApplication13\obj\Debug\net8.0\WebApplication13.MvcApplicationPartsAssemblyInfo.cs

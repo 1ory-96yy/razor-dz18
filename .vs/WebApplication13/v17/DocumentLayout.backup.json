@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\razor\\WebApplication13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|c:\\razor\\webapplication13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|c:\\razor\\webapplication13\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|c:\\razor\\webapplication13\\webapplication13.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|solutionrelative:webapplication13.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|c:\\razor\\webapplication13\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|c:\\razor\\webapplication13\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|c:\\razor\\webapplication13\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|c:\\razor\\webapplication13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{62250C88-24F5-4B6A-BF17-E9723DEF2127}|WebApplication13.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artur\\AppData\\Local\\Temp\\05aec028-519a-40d1-a359-62dc1126fdcd_WebApplication13.zip.dcd\\WebApplication13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication13\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "C:\\razor\\WebApplication13\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:45:57.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication13\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\razor\\WebApplication13\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAcwFIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:40:15.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebApplication13",
+              "DocumentMoniker": "C:\\razor\\WebApplication13\\WebApplication13.csproj",
+              "RelativeDocumentMoniker": "WebApplication13.csproj",
+              "ToolTip": "C:\\razor\\WebApplication13\\WebApplication13.csproj",
+              "RelativeToolTip": "WebApplication13.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-27T14:35:57.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication13\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
+              "ToolTip": "C:\\razor\\WebApplication13\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:29:48.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication13\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\razor\\WebApplication13\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:22:37.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\razor\\WebApplication13\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\razor\\WebApplication13\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAjwEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:20:47.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\razor\\WebApplication13\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\razor\\WebApplication13\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-27T14:20:39.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\artur\\AppData\\Local\\Temp\\05aec028-519a-40d1-a359-62dc1126fdcd_WebApplication13.zip.dcd\\WebApplication13\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\Users\\artur\\AppData\\Local\\Temp\\05aec028-519a-40d1-a359-62dc1126fdcd_WebApplication13.zip.dcd\\WebApplication13\\appsettings.json",
+              "ToolTip": "C:\\Users\\artur\\AppData\\Local\\Temp\\05aec028-519a-40d1-a359-62dc1126fdcd_WebApplication13.zip.dcd\\WebApplication13\\appsettings.json[Tylko do odczytu]",
+              "RelativeToolTip": "..\\..\\Users\\artur\\AppData\\Local\\Temp\\05aec028-519a-40d1-a359-62dc1126fdcd_WebApplication13.zip.dcd\\WebApplication13\\appsettings.json[Tylko do odczytu]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-27T14:19:52.468Z",
+              "EditorCaption": "[Tylko do odczytu]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
